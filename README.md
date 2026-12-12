@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/schedule-i/)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/schedule-i/)
 
 # Schedule I - Hyland Lab Stash Case Mod Menu & Cheat Engine Table (.CT, +16) v1.0 [EN / RU]
 
@@ -8,7 +8,7 @@ I built a reversible Cheat Engine table (`.CT`, +16 AOB scripts, RU & EN) and a 
 - **Free right away (Day 0):** clean flat `.CT` tables (`ScheduleI_RU_v1.0.CT` and `ScheduleI_EN_v1.0.CT`) on GitHub Releases, Boosty, PlayGround, and FearLess CE.
 - **In-game Mod Menu (`ScheduleI-ModMenu-v1.0.zip`):** opens in 14-day Early Access on [Boosty («Flagships 14d» / 290 RUB)](https://boosty.to/cd_tixo/posts/03273e47-9825-466d-9017-c189cd92d95d) and becomes open to everyone on Day 15.
 
-**[Video demo, screenshots & full game page](https://neoru-droid.github.io/en/games/schedule-i/)**
+**[Video demo, screenshots & full game page](https://neoru-droid.com/en/games/schedule-i/)**
 
 ![Hyland Lab Stash Case v1.0 - Lab Tab (EN)](docs/screenshots/06_lab_case_en.png)
 
@@ -86,7 +86,7 @@ Author: **neoru-droid**
 - **Сразу открыто для всех:** чистые таблицы `ScheduleI_RU_v1.0.CT` и `ScheduleI_EN_v1.0.CT` в GitHub Releases, на Boosty, PlayGround и FearLess CE.
 - **Мод-меню (`ScheduleI-ModMenu-v1.0.zip`):** 14 дней в раннем доступе на [Boosty («Флагманы и всё сразу» 290 ₽)](https://boosty.to/cd_tixo/posts/03273e47-9825-466d-9017-c189cd92d95d), на 15-й день открывается для всех.
 
-**[Видео-демо, скриншоты и страница игры на витрине](https://neoru-droid.github.io/games/schedule-i/)** · [Telegram @neoru_droid](https://t.me/neoru_droid)
+**[Видео-демо, скриншоты и страница игры на витрине](https://neoru-droid.com/games/schedule-i/)** · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Лабораторный кейс Хайленд-Лаб v1.0 - Вкладка Лаба](docs/screenshots/01_lab_case_ru.png)
 
