@@ -6,7 +6,7 @@
 I built a reversible Cheat Engine table (`.CT`, +16 AOB scripts, RU & EN) and a native IL2CPP in-game Mod Menu (`version.dll`, Hyland Lab Stash Case MK-IV) for **Schedule I** (`v0.4.7f12`, Unity `2022.3.62f2` IL2CPP x64).
 
 - **Free right away (Day 0):** clean flat `.CT` tables (`ScheduleI_RU_v1.0.CT` and `ScheduleI_EN_v1.0.CT`) on GitHub Releases, Boosty, PlayGround, and FearLess CE.
-- **In-game Mod Menu (`ScheduleI-ModMenu-v1.0.zip`):** opens in 14-day Early Access on [Boosty («Flagships 14d» / 290 RUB)](https://boosty.to/cd_tixo/posts/03273e47-9825-466d-9017-c189cd92d95d) and becomes open to everyone on Day 15.
+- **In-game Mod Menu (`ScheduleI-ModMenu-v1.0.zip`):** opens in 30-day Early Access on [Boosty («Flagships 30d» / 290 RUB)](https://boosty.to/cd_tixo/posts/03273e47-9825-466d-9017-c189cd92d95d) and becomes open to everyone on Day 31.
 
 **[Video demo, screenshots & full game page](https://neoru-droid.com/en/games/schedule-i/)**
 
@@ -84,7 +84,7 @@ Author: **neoru-droid**
 Сделал для **Schedule I** (`v0.4.7f12`, Unity IL2CPP x64) отдельную таблицу Cheat Engine (`.CT`, +16 AOB-скриптов на русском и английском) и внутриигровое мод-меню в виде полевого кейса Хайленд-Лаб (`version.dll`, без конфликта с BepInEx/MelonLoader).
 
 - **Сразу открыто для всех:** чистые таблицы `ScheduleI_RU_v1.0.CT` и `ScheduleI_EN_v1.0.CT` в GitHub Releases, на Boosty, PlayGround и FearLess CE.
-- **Мод-меню (`ScheduleI-ModMenu-v1.0.zip`):** 14 дней в раннем доступе на [Boosty («Флагманы и всё сразу» 290 ₽)](https://boosty.to/cd_tixo/posts/03273e47-9825-466d-9017-c189cd92d95d), на 15-й день открывается для всех.
+- **Мод-меню (`ScheduleI-ModMenu-v1.0.zip`):** 30 дней в раннем доступе на [Boosty («Флагманы и всё сразу» 290 ₽)](https://boosty.to/cd_tixo/posts/03273e47-9825-466d-9017-c189cd92d95d), на 31-й день открывается для всех.
 
 **[Видео-демо, скриншоты и страница игры на витрине](https://neoru-droid.com/games/schedule-i/)** · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
